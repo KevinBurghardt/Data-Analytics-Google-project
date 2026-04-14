@@ -1,0 +1,2 @@
+Google Data Analytics Certificate
+Cleaned and analysed a 32,596-row U.S. job postings dataset, conducting exploratory analysis to map seasonal demand, geographic concentration, and industry trends. Applied an OLS Linear Probability Model to test causal hypotheses, finding that Easy Apply reduces hiring probability by 5.6 percentage points — the only statistically significant predictor among the variables tested.
